@@ -10,10 +10,10 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	#Checks for user input and adds/subtracts y position
-	if Input.is_key_pressed(KEY_A):
+	if Input.is_key_pressed(KEY_W):
 		position.y-=speed*delta
 		
-	if Input.is_key_pressed(KEY_D):
+	if Input.is_key_pressed(KEY_S):
 		position.y+=speed*delta
 		
 	#Makes it so users can't go outside boundrey
