@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-var speed=400
+var speed=500
 var red_wins=0
 var blue_wins=0
 var game_over=false

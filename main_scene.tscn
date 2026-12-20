@@ -5,7 +5,7 @@
 [ext_resource type="Script" uid="uid://ie0mtl4nv5y1" path="res://blueP(AI)script.gd" id="2_gyfs4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_aiaxx"]
-size = Vector2(40, 225.5)
+size = Vector2(40, 150)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0f027"]
 size = Vector2(37, 37)
@@ -20,11 +20,11 @@ script = ExtResource("1_d5x1h")
 offset_left = -172.0
 offset_top = -110.0
 offset_right = -132.0
-offset_bottom = 115.0
+offset_bottom = 40.0
 color = Color(1, 0, 0, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="RedP(User)" unique_id=1867274221]
-position = Vector2(-152, 3)
+position = Vector2(-152, -35)
 shape = SubResource("RectangleShape2D_aiaxx")
 
 [node name="BlueP(AI)" type="CharacterBody2D" parent="." unique_id=987217920]
@@ -35,11 +35,11 @@ script = ExtResource("2_gyfs4")
 offset_left = 206.0
 offset_top = -110.0
 offset_right = 246.0
-offset_bottom = 117.0
+offset_bottom = 40.0
 color = Color(0, 0, 1, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BlueP(AI)" unique_id=1035962468]
-position = Vector2(225, 3)
+position = Vector2(225, -35)
 shape = SubResource("RectangleShape2D_aiaxx")
 
 [node name="Ball_main" type="CharacterBody2D" parent="." unique_id=304386844]
